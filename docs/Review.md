@@ -10,7 +10,7 @@
 - 入稿Gerber ZIPのSHA-256：`c9d93c8897e26d0294605a470f546e4d6d536f6c73dc784d9e3409c3b2c71776`。
 - 発注時の状態：ファイル審査。
 
-## 最新の判定（2026-11-30）— 発注可（実機確認は試作基板で行う）
+## 発注前の検証結果（2026-11-30）
 
 挿入ランドとSMDランドの間隔のWarningは **14 → 0件**（表・裏とも0件）。基板DFMのDangerは全項目0件。パッド対配線、パッド内ビア、シルク対パッド・穴はDanger・Warningとも0件。23品種106点のSMTもDanger・Warningとも0件。KiCadのERC・DRC・未配線・回路図との不一致は各0件。 [最新の解析PDF](verification/JLCDFM-106-Land14-Zero-2026-11-30.pdf) ／ [JLCDFMの解析画面](https://jlcdfm.com/viewer?pcbUploadFileId=650215360152088577)
 

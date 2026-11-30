@@ -6,7 +6,7 @@
 
 ## 実装と部品手配
 
-RS-232C Tap Loggerの表面の挿入部品と裏面のはんだ付け箇所は、手はんだ実装図の1・2ページに掲載した。[手はんだ実装図](../enclosure/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[現行JLCDFMの検査レポート](verification/JLCDFM-106-Land14-Zero-2026-11-30.pdf)
+RS-232C Tap Loggerの表面の挿入部品と裏面のはんだ付け箇所は、手はんだ実装図の1・2ページに掲載した。[手はんだ実装図](../enclosure/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[発注版のJLCDFM結果](https://jlcdfm.com/viewer?pcbUploadFileId=650297045425614850)
 
 **2026-11-30版の変更**　C32（22 µF／25 V、C12891）をPS1出力のBUCK_5Vに、D3（SMAJ15A、C113958、Extended部品）をDC_INに追加した。C29・C30の接続先をGNDからBIASに変え、R44・R45と並列になる位置へ移した。実装BOMと配置CSVは23品種106点で一致し、裏面ペースト開口は273。C24のCPLはX=23.0000、Y=−63.8500 mm、90°。C32はDFM再確認で移動し、X=35.1500、Y=−57.6000 mm、90°。D3はX=62.7500、Y=−90.0000 mm、180°（JLCDFMの裏面配置表示でカソードのパッド1が右側）。**JLCDFMで106点版を再解析済み。SMTは危険・警告0件。基板DFMの指摘と実装向きの照合状況は[発注前レビュー](Review.md)を参照。**
 

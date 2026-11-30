@@ -12,16 +12,14 @@
 
 ## 発注前の検証結果（2026-11-30）
 
-挿入ランドとSMDランドの間隔のWarningは **14 → 0件**（表・裏とも0件）。基板DFMのDangerは全項目0件。パッド対配線、パッド内ビア、シルク対パッド・穴はDanger・Warningとも0件。23品種106点のSMTもDanger・Warningとも0件。KiCadのERC・DRC・未配線・回路図との不一致は各0件。 [最新の解析PDF](verification/JLCDFM-106-Land14-Zero-2026-11-30.pdf) ／ [JLCDFMの解析画面](https://jlcdfm.com/viewer?pcbUploadFileId=650215360152088577)
+発注版のGerberで、PCB DFMはDanger 0／Warning 266、SMT DFMはDanger 0／Warning 0（23品種106点）。シルク対パッド・穴はDanger・Warningとも0件。表面シルクの製品名・REV.1・発行日を確認した。D3のカソード帯は裏面2Dで右側のDC_INパッド1に一致する。KiCadのERC・DRC・未配線・回路図との不一致は各0件。[発注版のJLCDFM結果](https://jlcdfm.com/viewer?pcbUploadFileId=650297045425614850)
 
-**2026-11-30 製品名変更**　製品名を「Serial Tap Logger」から「RS-232C Tap Logger」に変更した。表面シルクを「RS-232C TAP LOGGER」「REV.1」に変え、KiCadプロジェクトと入稿ZIPを `RS232C-Tap-Logger` に改名した。再出力したGerberは表面シルクだけが変わり、銅箔・レジスト・ペースト・外形・ドリルは変更前と同一。DRC・ERC・未配線・回路図との不一致は各0件。BOM・CPLは変更なし。図面枠のリビジョンは1、日付は2026-11-30（シルクの発行日も同日）。入稿ZIP `RS232C-Tap-Logger-Rev1-Gerber.zip` のSHA-256は `c9d93c8897e26d0294605a470f546e4d6d536f6c73dc784d9e3409c3b2c71776`（`scripts/export_fabrication.py` で出力。ジョブファイルを追加した11ファイル。層の内容は前のZIPと同一）。**改名後の入稿ZIPでJLCDFMを再実行済み。** PCBはDanger 0／既知のWarning 266件、SMTはDanger 0／Warning 0（23品種106点）。表面シルクの製品名・REV.1・発行日を確認した。D3のカソード帯は裏面2Dで右側のDC_INパッド1に一致する。[現行ZIPの再検査結果](https://jlcdfm.com/viewer?pcbUploadFileId=650297045425614850)
-
-| 確認箇所 | 修正前 → 修正後（KiCad最小実寸） |
+| 確認箇所 | 発注版のKiCad最小実寸 |
 |---|---:|
-| Y1と周囲の裏面SMDランド | 2.138 → 3.296 mm |
-| PS1–Q3 | 2.155 → 3.386 mm |
-| PS1–C32 | 2.932 → 3.330 mm |
-| J2.10–J6.1 | 2.805 → 3.105 mm |
+| Y1と周囲の裏面SMDランド | 3.296 mm |
+| PS1–Q3 | 3.386 mm |
+| PS1–C32 | 3.330 mm |
+| J2.10–J6.1 | 3.105 mm |
 
 Y1を移設し、RTC_OSCI・RTC_OSCOに各1個のビアを追加して引き直した。Q3を回転・移設し、電源配線とSD_CSを引き直した。C32を移設し、J2.10の銅径を4.80 → 4.20 mmにした。J2.10のφ3.20 mmの穴を維持し、環幅は0.50 mm。基板外形、非めっき穴、Y1以外の部品穴の加工寸法は維持した。Gerber、CPL、ピン照合表、組立図、STEPを更新した。Q3のCPLは270°で、裏面表示の左下のピン1がUSB_VBUSのランドに一致する。 [Q3照合画面](verification/JLCDFM_Land14_Q3_2026-11-30.jpg)
 

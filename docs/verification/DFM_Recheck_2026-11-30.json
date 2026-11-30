@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-30",
+  "manufacturing_release": "HOLD: oscillator startup/stability and power startup unmeasured; remaining PCB advisory warnings",
+  "fixed": [
+    "C32 moved from (130.75,112.5) to (133.25,113.0) mm; PS1 minimum pad clearance 0.43 -> 2.931519 mm",
+    "C32 and D3 footprint/child UUIDs regenerated; 25 duplicated identifiers eliminated (33 identifiers regenerated)",
+    "C22 moved 0.75 mm upward",
+    "C24 moved to (121.50,118.85), rotation 90; DC_IN routed at 0.45 mm",
+    "Y1 moved to (134.00,107.65), rotation 90; clock traces rerouted; TP6 moved 1 mm upward; N_RTS rerouted",
+    "R68, TP6 and R50 moved and connected",
+    "Silkscreen text moved and outlines locally trimmed; PCB placement and schematic footprint identifiers checked"
+  ],
+  "unique_board_uuids": 5570,
+  "pcb_tht_smd_danger_before": 8,
+  "pcb_tht_smd_danger_after": 0,
+  "remaining_danger_pairs_Gerber_mm": [],
+  "remaining_pairs_disposition": "Fixed by placement and routing changes; no waiver; JLCDFM unchanged Danger threshold 2.03 mm.",
+  "other_warnings": {
+    "annular_ring": "Via 0.15 mm is valid under separate via limits; minimum component PTH ring 0.20 mm",
+    "negative_mask": "All copper-matched mask flashes identical to copper aperture definitions: bottom 409, front 136; remaining 8 each are NPTH holes",
+    "silk_hole": "Fixed. Latest Gerber has no round holes (tented vias included) with less than 0.15 mm to silk. JLCDFM Danger and Warning are both 0.",
+    "silk_width_and_pad": "0.15 mm meets stated JLCPCB minimum; 146 visible footprint silk texts >=1 mm height and >=0.15 mm stroke",
+    "Pth_without_pad": "16 warnings name NPTH.drl, which explicitly declares NonPlated and has 8 non-plated mounting holes; viewer labels both drill files Plated",
+    "pad_to_track": "Fixed by routing geometry adjustment. JLCDFM reported Danger 0 and Warning 0."
+  },
+  "SMT_Danger": 0,
+  "SMT_Warning": 0,
+  "DRC": 0,
+  "unrouted": 0,
+  "schematic_parity": 0,
+  "sources": [
+    "https://jlcpcb.com/capabilities/pcb-capabilities"
+  ],
+  "dfm_url": "https://jlcdfm.com/viewer?pcbUploadFileId=650215360152088577",
+  "case_interference_pairs": 239,
+  "case_interferences": 0,
+  "power_startup_measured": false,
+  "JLCPCB_existing_quote_current": false,
+  "sha256": {
+    "pcb/Serial_Tap_Logger_RS232C_Rev1.kicad_pcb": "1d3552f6f5534a8be1d469267f2909f4cb0ebf396b0ee67162554a3f7d9fdae2",
+    "pcb/manufacturing/Serial_Tap_Logger_RS232C_Rev1_Gerber.zip": "7296e3eb1971648a45bc459ac02406afedce903612aa4f37b173e40f3568ee4a",
+    "pcb/manufacturing/PCBA_BOM.csv": "2b8e30209b77b64031dc4cb65f19d8bc43a3d386dd900a26952c90bb1f13e56c",
+    "pcb/manufacturing/PCBA_CPL.csv": "3113c9133562b0e7cef87ec45d004afaf3466280caa4cc931c3b42730cdde723",
+    "docs/verification/JLCDFM-106-Land14-Zero-2026-11-30.pdf": "5a38ccdccd3f3186317f49d63f737c1e312ad8f83956f468f19801d65f09a659"
+  },
+  "quote_JPY_before_shipping": 4705,
+  "quote_options": "HASL(with lead), Economic, Bottom, 5 boards",
+  "cart_added": false,
+  "fixed_pair_clearance_KiCad_mm": {
+    "C22.1-D2.2": 2.25,
+    "Y1.2-U12.3": 2.285574,
+    "PS1.1-C24.1": 5.479571,
+    "Y1.2-U12.4": 2.361593,
+    "Y1.2-U12.2": 2.643568
+  },
+  "pcb_tht_smd_warning": {
+    "before": 14,
+    "total": 0,
+    "top": 0,
+    "bottom": 0
+  },
+  "pcb_danger_total": 0,
+  "silk_to_hole_iterations": [
+    100,
+    30,
+    7,
+    5,
+    0
+  ],
+  "silk_to_hole_warning": 0,
+  "pcb_warning_display_counts": {
+    "pad_to_trace": 0,
+    "annular_ring": 100,
+    "tht_to_smd": 0,
+    "negative_soldermask_expansion": 50,
+    "silkscreen_to_pad": 0,
+    "silkscreen_to_hole": 0,
+    "silkscreen_line_width": 100,
+    "pth_without_pad": 16
+  },
+  "additional_KiCad_clearance_mm": {
+    "J3-R68": 4.209909,
+    "Y1-TP6": 3.217908,
+    "PS1-R50": 3.155003
+  },
+  "pad_to_trace_warning_before": 15,
+  "pad_to_trace_warning_after": 0,
+  "priority_adjustments": {
+    "C22.1-D2.2": 3.15,
+    "J8.4-D3.2": 3.85,
+    "J7.1-D3.2": 5.190333,
+    "J1.1-TP9.1": 4.05724,
+    "D3_CPL_deg": 180,
+    "case_modeled_interferences": 0
+  },
+  "land14_adjustments": {
+    "Y1_minimum_SMD_mm": 3.296137,
+    "PS1_to_Q3_mm": 3.386104,
+    "PS1_to_C32_mm": 3.33,
+    "J2_10_to_J6_1_mm": 3.105,
+    "Q3_CPL_deg": 270,
+    "RTC_OSCI_total_mm": [
+      6.075,
+      7.688
+    ],
+    "RTC_OSCO_total_mm": [
+      4.388,
+      9.739
+    ],
+    "rtc_measured": false,
+    "case_min_clearance_mm": {
+      "C32": 4.3199999999999985,
+      "D3": 3.6999999999999984,
+      "Y1": 5.1999999999999975
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "board_sha256": "236f9c12178ea191a7bf1fdb22ef090185189228e217fa34206e6d06cbf06704",
+  "carrier_direct_5V_capacitors": [
+    {
+      "reference": "C32",
+      "value_uF": 22.0,
+      "nets": [
+        "BUCK_5V",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C16",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C15",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C10",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C14",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C12",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C19",
+      "value_uF": 10.0,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C18",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C11",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C13",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C26",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C9",
+      "value_uF": 0.1,
+      "nets": [
+        "5V_A",
+        "GND"
+      ]
+    }
+  ],
+  "carrier_total_uF": 33,
+  "WeAct_schematic_5V_C1_C2_uF": 10.1,
+  "direct_total_uF": 43.1,
+  "assumed_linear_ramp_V": 5,
+  "assumed_ramp_time_ms_typical_only": 2.5,
+  "direct_charge_current_mA_typical_estimate": 86.2,
+  "C32_charge_current_mA_typical_estimate": 44,
+  "D3_cpl": {
+    "Designator": "D3",
+    "Mid X": "62.7500",
+    "Mid Y": "-90.0000",
+    "Layer": "Bottom",
+    "Rotation": "270.0"
+  },
+  "D3_pad1_net": "DC_IN",
+  "D3_pad1_xy_mm": [
+    161.25,
+    143
+  ],
+  "D3_pad2_net": "GND",
+  "D3_pad2_xy_mm": [
+    161.25,
+    147
+  ],
+  "JLCPCB_placement_verified": true,
+  "power_startup_measured": false,
+  "JLCPCB_verification_scope": "Fresh Economic quote: HASL selected before Economic and Bottom. 5 boards, 23 types, 106 placements. U1-U9/U12 pin 1 upper-left, Q3 pin 1 upper-left / pin 2 lower-left / pin 3 right, D1 cathode down, D2 left, D3 up verified in 2D viewer without rotation changes. Stopped before Save to Cart.",
+  "corrected_CPL_reuploaded": true,
+  "D3_evidence": "JLCPCB_DFM_Recheck_D3.jpg",
+  "quote_JPY_before_shipping": 4705,
+  "cart_added": false,
+  "assembly_type": "Economic",
+  "surface_finish": "HASL (with lead)",
+  "JLCPCB_quote_matches_current_board": true,
+  "C32_DFM_revision": "Moved to (133.25,113.0) mm; revised Gerber/CPL reuploaded and C32 alignment and D3 cathode up checked in new JLCPCB 2D quote."
+}

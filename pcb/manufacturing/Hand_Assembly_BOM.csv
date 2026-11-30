@@ -13,6 +13,7 @@ PS1,BP5293-50（ROHM 5 V・1 A）,1,個,秋月電子,111188,表面・手はん�
 A1 モジュール側,2213S-80G-774,1,本,秋月電子,102901,手はんだ・差し込み,2×40低オスを2×15ずつ2本に分割。適合ヘッダが実装済みなら不要,https://akizukidenshi.com/catalog/g/g102901/,ヘッダ未実装時,40,40
 J4 モジュール側,PH-1x40SG,1,本,秋月電子,100167,手はんだ・差し込み,相手ピン未付属の場合だけ1×12に切り出す,https://akizukidenshi.com/catalog/g/g100167/,ヘッダ未実装時,35,35
 A1,WeAct RP2350B Core 16MB,1,枚,AliExpress,,ソケットに装着,USB-C / 48 GPIO。A4希望。実チップのステッピングは受入時に確認,https://github.com/WeActStudio/WeActStudio.RP2350BCoreBoard,標準,未確認,
+A1 モジュール裏面 U7,APS6404L-3SQR-SN,1,個,未確認,,WeAct RP2350Bモジュール裏面・手はんだ,AP Memory。8 MiB（64 Mbit）・3.3 V系・SOP-8。Secondary Flash / PSRAM用U7の1番ピンを合わせる,https://www.apmemory.com/wp-content/uploads/APS6404L-3SQR.pdf,記録バッファ増量時,未確認,
 J4,2.4インチ SPI TFT + EC11・12ピン版,1,枚,AliExpress,,ソケットに装着,90.8×43.5mm参考版。端子順・高さ・穴位置は現物照合,https://ja.aliexpress.com/item/1005008766561044.html,標準,未確認,
 C27,SE-5R5-D155VY（1.5 F / 5.5 V）,1,個,秋月電子,104250,表面・手はんだ,平置き。＋を角パッド1、－をGND。基板からの浮き0.5 mm以下。R67経由でU12（PCF8563）のバックアップ電源,https://akizukidenshi.com/catalog/g/g104250/,標準,150,150
 C22,RDEC71H226MWK1H03B（22 µF / 50 V）,1,個,秋月電子,108156,表面・手はんだ,5 mmピッチ。無極性。WeAct下にシルクの枠へ横倒し実装。ボディ下面の浮き0.35 mm以下,https://akizukidenshi.com/catalog/g/g108156/,標準,80,80

@@ -1,0 +1,351 @@
+(footprint "Grove_110990037_RightAngle_Silk_J7"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Seeed Grove 4-pin 2.0 mm right-angle 110990037 (Akizuki 112634). Source: fa-yoshinobu/PCB_Rule modules/seeed_Grove_110990037. Cable entry at -Y.")
+	(property "Reference" "REF**"
+		(at 0 6.15 0)
+		(layer "F.SilkS")
+		(uuid "51bb2a59-0e85-4c5c-bab6-afc7898282fa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Grove_110990037_RightAngle_Silk_J7"
+		(at -0.025 6.45 0)
+		(layer "F.Fab")
+		(uuid "3d07a767-a7d4-40f2-8c90-7fac901204b6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30def0bb-cdfa-476b-9d85-87f029693d43")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a9907f68-2c18-4ce6-8af7-f39639730ee8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Supplier" "Akizuki 112634 (Seeed 110990037)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59c97f44-38c2-4255-be72-ed471f56a4da")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Assembly" "Hand assembly"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "101652a0-23fc-4d42-863e-fc13fb74d9c4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "OrderCode" "112634"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "271ea8fb-71d6-4f79-b966-6aa0ad0c562d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "Seeed 110990037"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "07b3bf30-4888-421a-bd90-b5f4a154633b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5 -0.9)
+		(end -5 2.95837)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cf0e1ca9-f858-4c91-8e39-606eacb7fd11")
+	)
+	(fp_line
+		(start -5 3.580687)
+		(end -5 4.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2d879da5-e923-4738-9282-e2d043e01f69")
+	)
+	(fp_line
+		(start 0.825 4.9)
+		(end -5 4.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "68dd38af-d403-4a0f-88c1-66a19bae8a1d")
+	)
+	(fp_line
+		(start 5 -0.9)
+		(end 5 2.833906)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a7f3927d-4d8d-4558-9565-f8159b1ee748")
+	)
+	(fp_line
+		(start 5 3.381546)
+		(end 5 4.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "289c6bb6-532b-4e2c-9c0c-32d487ea2a93")
+	)
+	(fp_line
+		(start 5 4.9)
+		(end 1.475 4.9)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "15c98485-f011-4d45-8757-3ec1e6ecba47")
+	)
+	(fp_line
+		(start -5.25 -5.15)
+		(end -5.25 5.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "98925a59-43f4-4c8a-b8f1-b3d0dad35955")
+	)
+	(fp_line
+		(start -5.25 5.15)
+		(end 5.25 5.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ed2c9f70-e19a-4799-b17f-57b57e106cdf")
+	)
+	(fp_line
+		(start 5.25 -5.15)
+		(end -5.25 -5.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fe42e7f2-6b5c-4003-a853-082a5200e0c6")
+	)
+	(fp_line
+		(start 5.25 5.15)
+		(end 5.25 -5.15)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1d1b5097-c46b-4450-b027-c818f44322af")
+	)
+	(fp_line
+		(start -5 -4.9)
+		(end -2.79908 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "52ec1a3b-3ba9-4e75-a3fe-ca838b2d76a8")
+	)
+	(fp_line
+		(start -5 1.6)
+		(end 5 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31f63df6-bc53-4712-bffa-340d2fbbd7ec")
+	)
+	(fp_line
+		(start -5 4.9)
+		(end -5 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95b83e1b-7615-4961-8848-edbf9f419968")
+	)
+	(fp_line
+		(start -5 4.9)
+		(end 5 4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "18be01a5-c99b-499a-b694-b3b14f256989")
+	)
+	(fp_line
+		(start -2.79908 -4.9)
+		(end -2.79908 -3.8989)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "74b414ef-7d24-40de-974a-02995f39c080")
+	)
+	(fp_line
+		(start -2.79908 -3.8989)
+		(end 2.79908 -3.8989)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7bd47f8d-64a7-48ed-a235-a245344d0c03")
+	)
+	(fp_line
+		(start 2.79908 -4.9)
+		(end 5 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3acd56c7-07fd-47fb-be1e-5ded29df4c8b")
+	)
+	(fp_line
+		(start 2.79908 -3.8989)
+		(end 2.79908 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "88624880-b696-498a-96b3-42c11983e32a")
+	)
+	(fp_line
+		(start 5 4.9)
+		(end 5 -4.9)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b9df65d3-faf3-461a-aa09-787b6c34d186")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "a7a552da-ba0a-49e3-8a57-90087559cd8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -2.99974 3.20012)
+		(size 1.3 1.3)
+		(drill 0.79756)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3f82b6d9-63b7-42da-bd0c-5f52e499f91b")
+	)
+	(pad "2" thru_hole circle
+		(at -0.99822 3.2)
+		(size 1.3 1.3)
+		(drill 0.79756)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "acfc4386-c778-4160-806e-9124f8cd38db")
+	)
+	(pad "3" thru_hole circle
+		(at 0.99822 3.2)
+		(size 1.3 1.3)
+		(drill 0.79756)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f60658c0-4016-4e33-845b-099ce00f9d1b")
+	)
+	(pad "4" thru_hole circle
+		(at 2.99974 3.2)
+		(size 1.3 1.3)
+		(drill 0.79756)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "4cf4963d-a61d-4961-a7d8-6a806da2530e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Tap.pretty/GROVE_110990037_ENVELOPE.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

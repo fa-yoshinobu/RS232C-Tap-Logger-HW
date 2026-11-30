@@ -1,0 +1,26 @@
+{
+  "F": {
+    "minimum_exposed_round_hole": {
+      "ref": "A1.23",
+      "x": 81.44999999999999,
+      "y": -69.88,
+      "gap_mm": 0.614105,
+      "via": false
+    },
+    "below_0_15_exposed": [],
+    "below_0_15_vias": 0,
+    "circle_holes": 603
+  },
+  "B": {
+    "minimum_exposed_round_hole": {
+      "ref": "J4.",
+      "x": 92.35,
+      "y": -10.900000000000006,
+      "gap_mm": 1.004843,
+      "via": false
+    },
+    "below_0_15_exposed": [],
+    "below_0_15_vias": 0,
+    "circle_holes": 603
+  }
+}

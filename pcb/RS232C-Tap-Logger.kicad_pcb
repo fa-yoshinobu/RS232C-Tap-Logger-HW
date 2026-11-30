@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Serial Tap Logger / RS-232C")
-		(date "2026-11-25")
-		(rev "1 DC / Prototype")
+		(title "RS-232C Tap Logger")
+		(date "2026-11-30")
+		(rev "1")
 		(comment 1 "100 x 100 mm | Single-sided PCBA | Rear module sockets")
 	)
 	(layers
@@ -174,7 +174,7 @@
 			)
 		)
 		(path "/34aee37b-d624-4b30-ae24-21422b246d3b")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -295,7 +295,7 @@
 			)
 		)
 		(path "/ec47d068-b177-4853-ba96-ea729637c4a5")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -416,7 +416,7 @@
 			)
 		)
 		(path "/73b26a8d-8c1f-4371-8c2b-61d0bee1af94")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -544,7 +544,7 @@
 		)
 		(path "/ee407b2f-6834-5c6d-9365-065d916d6a33")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2056,7 +2056,7 @@
 		)
 		(path "/3f4c118e-4591-411a-ab64-afadbe1ec8ec")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2201,7 +2201,7 @@
 			)
 		)
 		(path "/b1de0a26-109f-49ff-9f6b-e75cfeb06865")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2660,7 +2660,7 @@
 			)
 		)
 		(path "/794a546d-18f7-4d9b-928a-a200191bfb47")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3047,7 +3047,7 @@
 		)
 		(path "/9526d721-7e21-54d3-b291-e10d4b039326")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3405,7 +3405,7 @@
 		)
 		(path "/32f7586d-7596-4b45-bb8b-b4c5d8e6f02e")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3752,7 +3752,7 @@
 			)
 		)
 		(path "/65369308-9887-44d7-ace6-5b1d46ab235c")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3879,7 +3879,7 @@
 		)
 		(path "/d92ce9e2-3e6d-51ec-af14-0d410c666d7e")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4175,7 +4175,7 @@
 			)
 		)
 		(path "/c36ba9b8-02c9-4f89-8ba1-368ec4983817")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4305,7 +4305,7 @@
 		)
 		(path "/cef0f1f5-e33c-5d0b-be18-91db0a98bdf7")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4711,7 +4711,7 @@
 		)
 		(path "/763e37a8-e656-518d-bb60-51f7d06cf520")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5043,7 +5043,7 @@
 		)
 		(path "/16a5bfaa-5f05-58fc-9535-192c093cb6b7")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5420,7 +5420,7 @@
 		)
 		(path "/4328e23f-71a6-4ee3-b850-45c6a2ea3b64")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5746,7 +5746,7 @@
 			)
 		)
 		(path "/790c4af0-f24a-43a6-8518-d4806c06a1d5")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5897,7 +5897,7 @@
 		)
 		(path "/f50e6319-232f-4b53-8dc0-a6cfc49ef837")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7289,7 +7289,7 @@
 		)
 		(path "/541ed984-33c7-540b-8aaf-63e1a611859a")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8269,7 +8269,7 @@
 		)
 		(path "/e20eda3d-a04b-40f0-82bc-db490ca8f35f")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9093,7 +9093,7 @@
 		)
 		(path "/3cbfcf16-58e9-4cd7-82b0-9bf4aed2f8ac")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9813,7 +9813,7 @@
 		)
 		(path "/e2f807ad-92d6-578a-ae05-6cc147ea0978")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -10857,7 +10857,7 @@
 		)
 		(path "/cd6d1533-8d20-56d9-a5a4-d0f27e9a0028")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11449,7 +11449,7 @@
 		)
 		(path "/3fdf4a4e-fac6-5ea0-a58a-c4cfc2361421")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13942,7 +13942,7 @@
 		)
 		(path "/068c70e1-62bf-5dbc-aa0d-1997a83ae8c5/661166d4-9301-4847-89dc-73233180b01f")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -16232,7 +16232,7 @@
 		)
 		(path "/c11cbbd6-acce-4271-be2d-e0fc766f07f7")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16823,7 +16823,7 @@
 		)
 		(path "/0f24918e-944c-5c27-8f59-7b0f7be4e295")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17020,7 +17020,7 @@
 		)
 		(path "/82e1ca71-d133-573d-99e5-5df3adfb8e55")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -18709,7 +18709,7 @@
 		)
 		(path "/745e5a65-6305-494e-8faa-e3909fe3057c")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -19512,7 +19512,7 @@
 		)
 		(path "/60b42a69-ccd2-4c72-9809-5579062731c7")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -19703,7 +19703,7 @@
 		)
 		(path "/068c70e1-62bf-5dbc-aa0d-1997a83ae8c5/101fb647-b835-4af4-a467-9929c23e437e")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -20485,7 +20485,7 @@
 		)
 		(path "/7a2c72ba-d145-5f05-ab22-cadbde1f1786")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -20682,7 +20682,7 @@
 		)
 		(path "/fa08f450-09ef-54fa-a8be-6ab961cd17a4")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -22851,7 +22851,7 @@
 		)
 		(path "/9091c676-a4d9-5e7c-ba8a-256702d3cefb")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24270,7 +24270,7 @@
 		)
 		(path "/dc97986b-913f-49b9-917c-725773dd58a3")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -24658,7 +24658,7 @@
 		)
 		(path "/773ec1c0-df50-5e40-a746-392b568e05d7")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25052,7 +25052,7 @@
 		)
 		(path "/dfce4c1a-c63e-5cbe-8887-dd61efdc7b3a")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25249,7 +25249,7 @@
 		)
 		(path "/17e26b7d-4835-57a2-9c29-0510b537e992")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -25446,7 +25446,7 @@
 		)
 		(path "/705e744f-dc0c-50ef-ae34-a4fb5b337746")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -28984,7 +28984,7 @@
 		)
 		(path "/d4ec04ba-bf26-515b-ab53-199147dab5be")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29181,7 +29181,7 @@
 		)
 		(path "/a09b1127-064a-5562-9f03-56ab048e29fc")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -29378,7 +29378,7 @@
 		)
 		(path "/fa9c830a-d3ec-51fa-9d67-96f54d52a745")
 		(sheetname "/")
-		(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+		(sheetfile "RS232C-Tap-Logger.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -30479,7 +30479,7 @@
 		(layer "Edge.Cuts")
 		(uuid "b843e0b3-bd61-483a-98ff-e3a14d59bf45")
 	)
-	(gr_text "RS-232C / REV.1"
+	(gr_text "REV.1"
 		(at 143.5 60.7 -0)
 		(layer "F.SilkS")
 		(uuid "92930673-a77a-445a-8948-c07a187081b4")
@@ -30512,7 +30512,7 @@
 			)
 		)
 	)
-	(gr_text "SERIAL TAP LOGGER"
+	(gr_text "RS-232C TAP LOGGER"
 		(at 143.5 58 -0)
 		(layer "F.SilkS")
 		(uuid "4447f790-b313-401d-9148-b69bdafc0026")

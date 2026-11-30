@@ -1,0 +1,12 @@
+RS232C-Tap-Logger-Rev1
+KiCad 10.0.8
+RS232C-Tap-Logger.kicad_pcb SHA256 94b998e333e1fb13195d7cb2540e16fce26cd0d0e12ff9a3890827614dd58e40
+RS232C-Tap-Logger.kicad_sch SHA256 52e6c109343482b1c91e23f6354691f186b8935edf487c5a0a8fe0ead6b97433
+RS232C-Tap-Logger.kicad_pro SHA256 6c7f7f0c658d3b9a46d0cd412e423a446c6ad3c1aecb3271eb1652ba7a2602e6
+ERC: 0 errors. DRC: 0 violations, 0 unconnected items, 0 schematic parity differences.
+PCBA: 23 BOM lines, 106 bottom placements; CPL positions match the board.
+B.Paste: 273 openings, all on factory-assembled pads.
+Archive: 11 files: RS232C-Tap-Logger-B_Cu.gbl, RS232C-Tap-Logger-B_Mask.gbs, RS232C-Tap-Logger-B_Paste.gbp, RS232C-Tap-Logger-B_Silkscreen.gbo, RS232C-Tap-Logger-Edge_Cuts.gm1, RS232C-Tap-Logger-F_Cu.gtl, RS232C-Tap-Logger-F_Mask.gts, RS232C-Tap-Logger-F_Silkscreen.gto, RS232C-Tap-Logger-job.gbrjob, RS232C-Tap-Logger-NPTH.drl, RS232C-Tap-Logger-PTH.drl
+RS232C-Tap-Logger-Rev1-Gerber.zip SHA256 c9d93c8897e26d0294605a470f546e4d6d536f6c73dc784d9e3409c3b2c71776
+RS232C-Tap-Logger-Rev1-PCBA-BOM.csv SHA256 2b8e30209b77b64031dc4cb65f19d8bc43a3d386dd900a26952c90bb1f13e56c
+RS232C-Tap-Logger-Rev1-PCBA-CPL.csv SHA256 3113c9133562b0e7cef87ec45d004afaf3466280caa4cc931c3b42730cdde723

@@ -4,22 +4,16 @@
   "interferences": [],
   "pairs": [
     {
-      "part": "WeAct_RP2350B_simplified001",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 1.509999999999991
-    },
-    {
-      "part": "WeAct_RP2350B_simplified001",
+      "part": "A1",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 0.9445436482629892
     },
     {
-      "part": "Y1",
+      "part": "A1",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.1999999999999975
+      "clearance_mm": 1.5099999999999902
     },
     {
       "part": "Y1",
@@ -28,340 +22,352 @@
       "clearance_mm": 7.9404030124421245
     },
     {
-      "part": "MJ179PH_ENVELOPE",
+      "part": "Y1",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 1.2206555615733774
+      "clearance_mm": 5.1999999999999975
     },
     {
-      "part": "MJ179PH_ENVELOPE",
+      "part": "J6",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 1.5
     },
     {
-      "part": "ROHM_BP5293-002",
+      "part": "J6",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 3.078538442661026
+      "clearance_mm": 1.2206555615733774
     },
     {
-      "part": "ROHM_BP5293-002",
+      "part": "PS1",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 1.699999999999985
     },
     {
-      "part": "DMR-09PGG002",
+      "part": "PS1",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 3.8881904531542735
+      "clearance_mm": 3.078538442661026
     },
     {
-      "part": "DMR-09PGG002",
+      "part": "J1",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 0.8999999999999986
     },
     {
-      "part": "GROVE_110990037_ENVELOPE",
+      "part": "J1",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 0.6
+      "clearance_mm": 3.8881904531542677
     },
     {
-      "part": "GROVE_110990037_ENVELOPE",
+      "part": "J7",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 11.0
     },
     {
-      "part": "TFT24_EC11_with_headers",
+      "part": "J7",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 0.5
+      "clearance_mm": 0.6
     },
     {
-      "part": "TFT24_EC11_with_headers",
+      "part": "J4",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 0.44999999999998863
     },
     {
-      "part": "KAMCAP_104250",
+      "part": "J4",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.439083593023616
+      "clearance_mm": 0.5
     },
     {
-      "part": "KAMCAP_104250",
+      "part": "C27",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 7.000178569150933
     },
     {
-      "part": "Murata_RDE_108156_Horizontal_P5mm",
+      "part": "C27",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.5
+      "clearance_mm": 5.439083593023616
     },
     {
-      "part": "Murata_RDE_108156_Horizontal_P5mm",
+      "part": "C22",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 15.649999999999979
     },
     {
-      "part": "AE-MICRO-SD-DIP_with_headers",
+      "part": "C22",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.5
+    },
+    {
+      "part": "J3",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 2.576062887431122
+    },
+    {
+      "part": "J3",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 2.1496511344867084
     },
     {
-      "part": "AE-MICRO-SD-DIP_with_headers",
-      "case": "Lid",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 2.576062887431126
-    },
-    {
-      "part": "DMR-09SGG002",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 1.7
-    },
-    {
-      "part": "DMR-09SGG002",
+      "part": "J2",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 0.8999999999999986
     },
     {
-      "part": "GROVE_110990037_ENVELOPE001",
+      "part": "J2",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 0.5999999999999943
+      "clearance_mm": 1.7
     },
     {
-      "part": "GROVE_110990037_ENVELOPE001",
+      "part": "J8",
       "case": "Lid",
       "overlap_mm3": 0.0,
       "clearance_mm": 3.4499999999999886
     },
     {
-      "part": "D_SOD-523",
+      "part": "J8",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 0.5999999999999943
+    },
+    {
+      "part": "D1",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.580000000000002
+    },
+    {
+      "part": "D1",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.289999999999997
     },
     {
-      "part": "D_SOD-523",
+      "part": "R6",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.580000000000002
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.682063400370076
     },
     {
-      "part": "R_0603_1608Metric001",
+      "part": "R6",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric001",
+      "part": "U4",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.682063400370076
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.113561873555135
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm001",
+      "part": "U4",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm001",
+      "part": "R36",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.113561873555135
-    },
-    {
-      "part": "R_0603_1608Metric003",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric003",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 25.94029490965744
     },
     {
-      "part": "R_0603_1608Metric005",
+      "part": "R36",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric005",
+      "part": "R40",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.548757790795335
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.54875779079534
     },
     {
-      "part": "C_0603_1608Metric001",
+      "part": "R40",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C5",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999999
+    },
+    {
+      "part": "C5",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric001",
+      "part": "R49",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999999
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999998
     },
     {
-      "part": "R_0603_1608Metric007",
+      "part": "R49",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 1.9235326616824697
     },
     {
-      "part": "R_0603_1608Metric007",
+      "part": "Q3",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999998
+      "overlap_mm3": 0.0,
+      "clearance_mm": 19.95260384010067
     },
     {
-      "part": "SOT-001",
+      "part": "Q3",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.719999999999999
     },
     {
-      "part": "SOT-001",
+      "part": "R20",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 19.95260384010067
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.54875779079534
     },
     {
-      "part": "R_0603_1608Metric009",
+      "part": "R20",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric009",
+      "part": "R30",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.548757790795335
+      "overlap_mm3": 0.0,
+      "clearance_mm": 20.67411183098322
     },
     {
-      "part": "R_0603_1608Metric011",
+      "part": "R30",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric011",
+      "part": "U12",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 20.674111830983218
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.58
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm003",
+      "part": "U12",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm003",
+      "part": "C24",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.58
-    },
-    {
-      "part": "C_1206_3216Metric001",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.3199999999999985
-    },
-    {
-      "part": "C_1206_3216Metric001",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 19.57842246461218
     },
     {
-      "part": "R_0603_1608Metric013",
+      "part": "C24",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.3199999999999985
+    },
+    {
+      "part": "R2",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.858098747191963
+    },
+    {
+      "part": "R2",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric013",
+      "part": "C16",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.858098747191963
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.48498042126969
     },
     {
-      "part": "C_0603_1608Metric003",
+      "part": "C16",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric003",
+      "part": "R31",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.48498042126969
-    },
-    {
-      "part": "R_0603_1608Metric015",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric015",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 23.164236307987387
     },
     {
-      "part": "R_0603_1608Metric017",
+      "part": "R31",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric017",
+      "part": "R58",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.016628430425044
-    },
-    {
-      "part": "R_0603_1608Metric019",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.700649323271371
+      "clearance_mm": 18.016628430425047
     },
     {
-      "part": "R_0603_1608Metric019",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.303147112591976
-    },
-    {
-      "part": "R_0603_1608Metric021",
+      "part": "R58",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric021",
+      "part": "R46",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.30314711259198
+    },
+    {
+      "part": "R46",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.700649323271385
+    },
+    {
+      "part": "R11",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.840394888481683
+    },
+    {
+      "part": "R11",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C32",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.141146402735146
     },
     {
       "part": "C32",
@@ -370,286 +376,286 @@
       "clearance_mm": 4.3199999999999985
     },
     {
-      "part": "C32",
+      "part": "R55",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.14114640273515
-    },
-    {
-      "part": "R_0603_1608Metric023",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric023",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 16.813311006740857
     },
     {
-      "part": "R_0603_1608Metric025",
+      "part": "R55",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric025",
+      "part": "R35",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 23.586814361153067
     },
     {
-      "part": "R_0603_1608Metric027",
+      "part": "R35",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric027",
+      "part": "R68",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.273188415651333
     },
     {
-      "part": "R_0603_1608Metric029",
+      "part": "R68",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric029",
+      "part": "R52",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.303193710388356
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.30319371038836
     },
     {
-      "part": "C_0603_1608Metric005",
+      "part": "R52",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "C_0603_1608Metric005",
+      "part": "C1",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 22.11233027862892
     },
     {
-      "part": "C_0603_1608Metric007",
+      "part": "C1",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric007",
+      "part": "C15",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 24.879688502873183
     },
     {
-      "part": "R_0603_1608Metric031",
+      "part": "C15",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 5.119999999999997
     },
     {
-      "part": "R_0603_1608Metric031",
+      "part": "R12",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.840394888481683
     },
     {
-      "part": "R_0603_1608Metric033",
+      "part": "R12",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric033",
+      "part": "R32",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 25.94029490965744
     },
     {
-      "part": "R_0603_1608Metric035",
+      "part": "R32",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric035",
+      "part": "R22",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 21.679999999999993
     },
     {
-      "part": "R_0603_1608Metric037",
+      "part": "R22",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric037",
+      "part": "R8",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.61321461969357
     },
     {
-      "part": "R_0603_1608Metric039",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 4.9812279756939555
-    },
-    {
-      "part": "R_0603_1608Metric039",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.694277462651687
-    },
-    {
-      "part": "R_0603_1608Metric041",
+      "part": "R8",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric041",
+      "part": "R45",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.694277462651687
+    },
+    {
+      "part": "R45",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.981227975693971
+    },
+    {
+      "part": "R24",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 21.679999999999993
     },
     {
-      "part": "R_0603_1608Metric043",
+      "part": "R24",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric043",
+      "part": "R19",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.58610563091891
     },
     {
-      "part": "R_0603_1608Metric045",
+      "part": "R19",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric045",
+      "part": "R4",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 21.148905963743452
     },
     {
-      "part": "R_0603_1608Metric047",
+      "part": "R4",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric047",
+      "part": "R14",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.58610563091891
     },
     {
-      "part": "C_0603_1608Metric009",
+      "part": "R14",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "C_0603_1608Metric009",
+      "part": "C30",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.940636405273672
     },
     {
-      "part": "C_0603_1608Metric011",
+      "part": "C30",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric011",
+      "part": "C17",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.596954539914847
     },
     {
-      "part": "R_0603_1608Metric049",
+      "part": "C17",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 5.119999999999997
     },
     {
-      "part": "R_0603_1608Metric049",
+      "part": "R43",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.694277462651687
     },
     {
-      "part": "R_0603_1608Metric051",
+      "part": "R43",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric051",
+      "part": "R25",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.772349310094032
     },
     {
-      "part": "C_0603_1608Metric013",
+      "part": "R25",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "C_0603_1608Metric013",
+      "part": "C4",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 18.654728623059626
     },
     {
-      "part": "R_0603_1608Metric053",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric053",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.303147112591976
-    },
-    {
-      "part": "C_0603_1608Metric015",
+      "part": "C4",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric015",
+      "part": "R44",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 22.191415006709242
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.30314711259198
     },
     {
-      "part": "R_0603_1608Metric055",
+      "part": "R44",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric055",
+      "part": "C7",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 22.191415006709242
+    },
+    {
+      "part": "C7",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "R37",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 24.23469625015931
+    },
+    {
+      "part": "R37",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "D3",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 15.459964704951487
     },
     {
       "part": "D3",
@@ -658,778 +664,772 @@
       "clearance_mm": 3.6999999999999984
     },
     {
-      "part": "D3",
+      "part": "R28",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 15.459964704951492
-    },
-    {
-      "part": "R_0603_1608Metric057",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric057",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 16.61321461969357
     },
     {
-      "part": "C_0603_1608Metric017",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric017",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.654728623059626
-    },
-    {
-      "part": "C_0603_1608Metric019",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric019",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.110157525530504
-    },
-    {
-      "part": "R_0603_1608Metric059",
+      "part": "R28",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric059",
+      "part": "C3",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 24.070706263007732
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.654728623059626
     },
     {
-      "part": "C_0603_1608Metric021",
+      "part": "C3",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric021",
+      "part": "C28",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.110157525530504
+    },
+    {
+      "part": "C28",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "R34",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 24.070706263007732
+    },
+    {
+      "part": "R34",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C2",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.61507434648461
     },
     {
-      "part": "R_0603_1608Metric061",
+      "part": "C2",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "R47",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999998
+    },
+    {
+      "part": "R47",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 2.2302753041036985
     },
     {
-      "part": "R_0603_1608Metric061",
+      "part": "C21",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 21.67999999999998
     },
     {
-      "part": "C_0603_1608Metric023",
+      "part": "C21",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 2.23205113613148
+      "clearance_mm": 2.2320511361314876
     },
     {
-      "part": "C_0603_1608Metric023",
+      "part": "C10",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999998
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.652294136244414
     },
     {
-      "part": "C_0603_1608Metric025",
+      "part": "C10",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric025",
+      "part": "R9",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.652294136244414
-    },
-    {
-      "part": "R_0603_1608Metric063",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric063",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 16.58610563091891
     },
     {
-      "part": "C_0603_1608Metric027",
+      "part": "R9",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "C_0603_1608Metric027",
+      "part": "C14",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 19.347628853912962
     },
     {
-      "part": "R_0603_1608Metric065",
+      "part": "C14",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 5.119999999999997
     },
     {
-      "part": "R_0603_1608Metric065",
+      "part": "R42",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.580678514463756
     },
     {
-      "part": "R_0603_1608Metric067",
+      "part": "R42",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric067",
+      "part": "R39",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 22.681320643694175
     },
     {
-      "part": "C_0603_1608Metric029",
+      "part": "R39",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "C_0603_1608Metric029",
+      "part": "C12",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.652294136244414
     },
     {
-      "part": "R_0603_1608Metric069",
+      "part": "C12",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 5.119999999999997
     },
     {
-      "part": "R_0603_1608Metric069",
+      "part": "R15",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.84031939888131
     },
     {
-      "part": "R_0603_1608Metric071",
+      "part": "R15",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric071",
+      "part": "R69",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 14.650788625743562
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm005",
+      "part": "R69",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.169999999999999
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm005",
+      "part": "U8",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 19.083995912806103
     },
     {
-      "part": "C_0603_1608Metric031",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric031",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 22.191415006709242
-    },
-    {
-      "part": "C_0603_1608Metric033",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric033",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.645805827605454
-    },
-    {
-      "part": "C_0603_1608Metric035",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric035",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.799259659335274
-    },
-    {
-      "part": "R_0603_1608Metric073",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric073",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 23.78232326750269
-    },
-    {
-      "part": "R_0603_1608Metric075",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.47
-    },
-    {
-      "part": "R_0603_1608Metric075",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.18023615887465
-    },
-    {
-      "part": "R_0603_1608Metric077",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric077",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.840394888481683
-    },
-    {
-      "part": "R_0603_1608Metric079",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric079",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.813311006740857
-    },
-    {
-      "part": "R_0603_1608Metric081",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric081",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999998
-    },
-    {
-      "part": "R_0603_1608Metric083",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric083",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.925022895110065
-    },
-    {
-      "part": "R_0603_1608Metric085",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.47
-    },
-    {
-      "part": "R_0603_1608Metric085",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.679999999999996
-    },
-    {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm007",
+      "part": "U8",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm007",
+      "part": "C8",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.935138027190686
+      "overlap_mm3": 0.0,
+      "clearance_mm": 22.191415006709242
     },
     {
-      "part": "R_0603_1608Metric087",
+      "part": "C8",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "C31",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.645805827605454
+    },
+    {
+      "part": "C31",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "C29",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.799259659335274
+    },
+    {
+      "part": "C29",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "R38",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 23.782323267502697
+    },
+    {
+      "part": "R38",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric087",
+      "part": "R21",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.580000000000002
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.18023615887465
     },
     {
-      "part": "R_0603_1608Metric089",
+      "part": "R21",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 5.47
     },
     {
-      "part": "R_0603_1608Metric089",
+      "part": "R17",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.840394888481683
     },
     {
-      "part": "C_0805_2012Metric001",
+      "part": "R17",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "R53",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.813311006740857
+    },
+    {
+      "part": "R53",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "R51",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999998
+    },
+    {
+      "part": "R51",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "R5",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.925022895110065
+    },
+    {
+      "part": "R5",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "R1",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.679999999999996
+    },
+    {
+      "part": "R1",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.47
+    },
+    {
+      "part": "U6",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.935138027190686
+    },
+    {
+      "part": "U6",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.169999999999999
+    },
+    {
+      "part": "R7",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.580000000000002
+    },
+    {
+      "part": "R7",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "R16",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.840394888481683
+    },
+    {
+      "part": "R16",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C19",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.218092655379706
+    },
+    {
+      "part": "C19",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.669999999999999
     },
     {
-      "part": "C_0805_2012Metric001",
+      "part": "C18",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.218092655379706
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.30188241684445
     },
     {
-      "part": "C_0603_1608Metric037",
+      "part": "C18",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric037",
+      "part": "C20",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.30188241684445
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999998
     },
     {
-      "part": "C_0805_2012Metric003",
+      "part": "C20",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.485152186229506
     },
     {
-      "part": "C_0805_2012Metric003",
+      "part": "R26",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999998
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.682063400370076
     },
     {
-      "part": "R_0603_1608Metric091",
+      "part": "R26",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric091",
+      "part": "U9",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.682063400370076
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.16420694352058
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm009",
+      "part": "U9",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm009",
+      "part": "U2",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.164206943520576
-    },
-    {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm011",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.169999999999999
-    },
-    {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm011",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 16.935138027190686
     },
     {
-      "part": "C_0603_1608Metric039",
+      "part": "U2",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.169999999999999
+    },
+    {
+      "part": "C6",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.61507434648461
+    },
+    {
+      "part": "C6",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric039",
+      "part": "R70",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.61507434648461
-    },
-    {
-      "part": "R_0603_1608Metric093",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric093",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 13.28177726647368
     },
     {
-      "part": "R_0603_1608Metric095",
+      "part": "R70",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric095",
+      "part": "R71",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.581206228739816
     },
     {
-      "part": "R_0603_1608Metric097",
+      "part": "R71",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 3.8006944109578735
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric097",
+      "part": "R50",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 21.67999999999998
     },
     {
-      "part": "R_0603_1608Metric099",
+      "part": "R50",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 3.8006944109578717
     },
     {
-      "part": "R_0603_1608Metric099",
+      "part": "R18",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.49622715205524
     },
     {
-      "part": "R_0603_1608Metric101",
+      "part": "R18",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.77817459305201
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric101",
+      "part": "R59",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.840394888481686
     },
     {
-      "part": "R_0603_1608Metric103",
+      "part": "R59",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.77817459305201
+      "clearance_mm": 4.778174593052025
     },
     {
-      "part": "R_0603_1608Metric103",
+      "part": "R60",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.615303006193223
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.615303006193226
     },
     {
-      "part": "R_0603_1608Metric105",
+      "part": "R60",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
+      "clearance_mm": 4.778174593052025
     },
     {
-      "part": "R_0603_1608Metric105",
+      "part": "R54",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.813311006740857
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm013",
+      "part": "R54",
       "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 4.169999999999999
+      "clearance_mm": 5.469999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm013",
+      "part": "U1",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 18.036252382354817
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm015",
+      "part": "U1",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm015",
+      "part": "U3",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.113561873555135
     },
     {
-      "part": "R_0603_1608Metric107",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric107",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.84031939888131
-    },
-    {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm017",
+      "part": "U3",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm017",
+      "part": "R10",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 19.414077366694507
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.84031939888131
     },
     {
-      "part": "R_0603_1608Metric109",
+      "part": "R10",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric109",
+      "part": "U5",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 19.414077366694507
+    },
+    {
+      "part": "U5",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 4.169999999999999
+    },
+    {
+      "part": "R33",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 24.30767233795914
     },
     {
-      "part": "D_SMA003",
+      "part": "R33",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "D2",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 18.388955741535863
+    },
+    {
+      "part": "D2",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 3.6999999999999984
     },
     {
-      "part": "D_SMA003",
+      "part": "R41",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.38895574153587
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.876578444696666
     },
     {
-      "part": "R_0603_1608Metric111",
+      "part": "R41",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric111",
+      "part": "R27",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.876578444696662
-    },
-    {
-      "part": "R_0603_1608Metric113",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric113",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 16.580000000000002
     },
     {
-      "part": "R_0603_1608Metric115",
+      "part": "R27",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric115",
+      "part": "R29",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.687652210573194
     },
     {
-      "part": "C_0603_1608Metric041",
+      "part": "R29",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C11",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 16.652294136244414
+    },
+    {
+      "part": "C11",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric041",
+      "part": "U7",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 16.652294136244414
+      "overlap_mm3": 0.0,
+      "clearance_mm": 23.26248203425697
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm019",
+      "part": "U7",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 4.169999999999999
     },
     {
-      "part": "SOIC-8_3.9x4.9mm_P1.27mm019",
+      "part": "R13",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 23.26248203425697
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.49622715205524
     },
     {
-      "part": "R_0603_1608Metric117",
+      "part": "R13",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric117",
+      "part": "R48",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.49622715205524
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.67999999999998
     },
     {
-      "part": "R_0603_1608Metric119",
+      "part": "R48",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 1.3000000000000007
     },
     {
-      "part": "R_0603_1608Metric119",
+      "part": "R67",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.67999999999998
-    },
-    {
-      "part": "R_0603_1608Metric121",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 5.469999999999999
-    },
-    {
-      "part": "R_0603_1608Metric121",
-      "case": "Lid",
-      "overlap_mm3": 0,
       "clearance_mm": 17.570153987405277
     },
     {
-      "part": "R_0603_1608Metric123",
+      "part": "R67",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric123",
+      "part": "R56",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 16.511989444938404
     },
     {
-      "part": "R_0603_1608Metric125",
+      "part": "R56",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric125",
+      "part": "R3",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
       "clearance_mm": 22.158212924331234
     },
     {
-      "part": "C_0603_1608Metric043",
-      "case": "Tray",
-      "overlap_mm3": 0.0,
-      "clearance_mm": 5.119999999999997
-    },
-    {
-      "part": "C_0603_1608Metric043",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 18.78119347622579
-    },
-    {
-      "part": "R_0603_1608Metric127",
+      "part": "R3",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.469999999999999
     },
     {
-      "part": "R_0603_1608Metric127",
+      "part": "C13",
       "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 21.679999999999993
-    },
-    {
-      "part": "C_0603_1608Metric045",
-      "case": "Tray",
       "overlap_mm3": 0.0,
-      "clearance_mm": 3.874045388270291
+      "clearance_mm": 18.78119347622579
     },
     {
-      "part": "C_0603_1608Metric045",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 17.368979855152432
-    },
-    {
-      "part": "C_0603_1608Metric047",
+      "part": "C13",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 5.119999999999997
     },
     {
-      "part": "C_0603_1608Metric047",
+      "part": "R23",
       "case": "Lid",
-      "overlap_mm3": 0,
+      "overlap_mm3": 0.0,
+      "clearance_mm": 21.679999999999993
+    },
+    {
+      "part": "R23",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.469999999999999
+    },
+    {
+      "part": "C26",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 17.368979855152432
+    },
+    {
+      "part": "C26",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 3.8740453882703068
+    },
+    {
+      "part": "C9",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
       "clearance_mm": 17.573437164372187
     },
     {
-      "part": "Serial_Tap_Logger_RS232C_Rev1_PCB",
+      "part": "C9",
+      "case": "Tray",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 5.119999999999997
+    },
+    {
+      "part": "RS232C-Tap-Logger_PCB",
+      "case": "Lid",
+      "overlap_mm3": 0.0,
+      "clearance_mm": 1.3662228076302616
+    },
+    {
+      "part": "RS232C-Tap-Logger_PCB",
       "case": "Tray",
       "overlap_mm3": 0.0,
       "clearance_mm": 0.004999999999999893
-    },
-    {
-      "part": "Serial_Tap_Logger_RS232C_Rev1_PCB",
-      "case": "Lid",
-      "overlap_mm3": 0,
-      "clearance_mm": 1.3662228076302616
     },
     {
       "part": "Tray",
@@ -1438,11 +1438,12 @@
       "clearance_mm": 0.0
     }
   ],
-  "method": "FreeCAD 1.1.4 / OpenCASCADE; non-DNP KiCad STEP; existing Tray/Lid retained; assembly translation (-98.5,155,-1.595) mm; interference threshold 1e-6 mm3; nominal models only",
+  "method": "OpenCASCADE 7.9.3; current KiCad PCBA (R66 DNP omitted) and existing Tray/Lid; assembly translation (-98.5, 155.0, -1.595) mm; interference threshold 1e-06 mm3; nominal models only",
   "assembly_readback_items": 121,
   "sha256": {
-    "pcb\\Serial_Tap_Logger_RS232C_Rev1.kicad_pcb": "1d3552f6f5534a8be1d469267f2909f4cb0ebf396b0ee67162554a3f7d9fdae2",
-    "enclosure\\3d-models\\Serial_Tap_Logger_RS232C_Rev1_PCBA.step": "fa1a53a7e6911faa8dd9b6c3eeb989a4a32fba432dafb16335ba336957461b0c",
-    "enclosure\\3d-models\\Case_Print_Rev1_Assembly.step": "eb6728a56137535af2d141df75e2a0f5f766d2bf192407a2d6a3589e766e3b7f"
+    "pcb\\RS232C-Tap-Logger.kicad_pcb": "94b998e333e1fb13195d7cb2540e16fce26cd0d0e12ff9a3890827614dd58e40",
+    "enclosure\\3d-models\\RS232C-Tap-Logger-Rev1-PCBA.step": "57979a083ab2d7e9b15eec3e55e513cc12f3bd460b180fc3b9181804d4f575b9",
+    "enclosure\\3d-models\\Case_Print_Rev1.step": "d67e474720f90d464adcb5492974feb6799730e08778c0787cb4350a1c6a0ddd",
+    "enclosure\\3d-models\\Case_Print_Rev1_Assembly.step": "95d3c82cc1637a9aa8adfb2efe333216400d3dae08b0e112e816b56b474bd9de"
   }
 }

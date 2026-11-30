@@ -86,7 +86,7 @@
 		)
 	)
 	(sheetname "/")
-	(sheetfile "Serial_Tap_Logger_RS232C_Rev1.kicad_sch")
+	(sheetfile "RS232C-Tap-Logger.kicad_sch")
 	(attr through_hole exclude_from_pos_files)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_arc

@@ -34,7 +34,176 @@
 (pin power_in line (at 11.4300 -2.5400 180) (length 2.5400) (name "V+" (effects (font (size 0.95 0.95)) )) (number "8" (effects (font (size 0.95 0.95)) )))
 (pin power_in line (at 11.4300 -7.6200 180) (length 2.5400) (name "V-" (effects (font (size 0.95 0.95)) )) (number "4" (effects (font (size 0.95 0.95)) )))
 ))
-(symbol "PMOS" (pin_names (offset 0.65)) (in_bom yes) (on_board yes) (property "Reference" "Q" (at 0.0000 10.1600 0) (effects (font (size 1.15 1.15)) )) (property "Value" "PMOS" (at 0.0000 7.6200 0) (effects (font (size 1.15 1.15)) )) (symbol "PMOS_0_1" (rectangle (start -5.0800 5.0800) (end 5.0800 -5.0800) (stroke (width 0.25) (type default)) (fill (type background)))) (symbol "PMOS_1_1" (pin input line (at -7.6200 -0.0000 0) (length 2.5400) (name "G" (effects (font (size 0.95 0.95)) )) (number "1" (effects (font (size 0.95 0.95)) )))
+(symbol "PMOS" (pin_names (offset 0.65) (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "Q" (at 0.0000 10.1600 0) (effects (font (size 1.15 1.15)) )) (property "Value" "PMOS" (at 0.0000 7.6200 0) (effects (font (size 1.15 1.15)) )) (symbol "PMOS_0_1"
+(polyline
+				(pts
+					(xy -0.746 -1.905) (xy -0.746 1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy -0.746 -0) (xy -3.54 -0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy -0.238 -2.286) (xy -0.238 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy -0.238 -1.778) (xy 2.302 -1.778) (xy 2.302 1.778) (xy -0.238 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy -0.238 -0.508) (xy -0.238 0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy -0.238 1.27) (xy -0.238 2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(circle
+				(center 0.651 -0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy 1.286 -0) (xy 0.27 -0.381) (xy 0.27 0.381) (xy 1.286 -0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+(polyline
+				(pts
+					(xy 1.54 -2.54) (xy 1.54 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(circle
+				(center 1.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+(circle
+				(center 1.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+(polyline
+				(pts
+					(xy 1.54 2.54) (xy 1.54 -0) (xy -0.238 -0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy 1.921 0.381) (xy 2.683 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline
+				(pts
+					(xy 2.302 0.381) (xy 1.921 -0.254) (xy 2.683 -0.254) (xy 2.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+(polyline (pts (xy -3.54 0) (xy -5.08 0)) (stroke (width 0) (type default)) (fill (type none)))
+(polyline (pts (xy 1.54 2.54) (xy 5.08 2.54)) (stroke (width 0) (type default)) (fill (type none)))
+(polyline (pts (xy 1.54 -2.54) (xy 5.08 -2.54)) (stroke (width 0) (type default)) (fill (type none)))
+) (symbol "PMOS_1_1" (pin input line (at -7.6200 -0.0000 0) (length 2.5400) (name "G" (effects (font (size 0.95 0.95)) )) (number "1" (effects (font (size 0.95 0.95)) )))
 (pin passive line (at 7.6200 2.5400 180) (length 2.5400) (name "S" (effects (font (size 0.95 0.95)) )) (number "2" (effects (font (size 0.95 0.95)) )))
 (pin passive line (at 7.6200 -2.5400 180) (length 2.5400) (name "D" (effects (font (size 0.95 0.95)) )) (number "3" (effects (font (size 0.95 0.95)) )))
 ))

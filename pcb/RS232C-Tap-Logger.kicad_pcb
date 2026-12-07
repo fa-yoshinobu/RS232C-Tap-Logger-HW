@@ -1943,7 +1943,7 @@
 			(uuid "ef8d156e-9fc8-4311-8ed4-fcad4b956ff8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/WeAct_RP2350B_simplified.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/WeAct_RP2350B_simplified.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2110,7 +2110,7 @@
 			(uuid "d2a1436a-520a-4bb0-8b5b-d35feb8e77e1")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/SII_VT-200-F_104005.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/SII_VT-200-F_104005.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2569,7 +2569,7 @@
 			(uuid "d670bb46-2f06-4b3f-aefe-eb2814cc68e9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Tap.pretty/MJ179PH_ENVELOPE.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/MJ179PH_ENVELOPE.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2949,7 +2949,7 @@
 			(uuid "753d7d0b-af72-4f70-b486-d5fbbdf812c6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/ROHM_BP5293-50.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/ROHM_BP5293-50_Fig31_Envelope.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3292,7 +3292,7 @@
 			(uuid "72686858-712c-4531-9aff-d2ff0fe0b603")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/DMR-09PGG.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/DMR-09PGG.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3661,7 +3661,7 @@
 			(uuid "4cf4963d-a61d-4961-a7d8-6a806da2530e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Tap.pretty/GROVE_110990037_ENVELOPE.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/GROVE_110990037_ENVELOPE.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4084,7 +4084,7 @@
 			(uuid "08d4b9ee-b1fb-4f67-9d2c-7a4c094b7562")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/TFT24_EC11_with_headers.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/TFT24_EC11_12P_90x43_Socket.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4437,7 +4437,7 @@
 			(uuid "d6457ebc-e826-47cb-b16f-20e0c5e37d5f")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Tap.pretty/KAMCAP_104250.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/KAMCAP_SE-5R5-D155VY_MaxEnvelope.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4613,7 +4613,7 @@
 			(uuid "a12a7d89-9501-4198-9789-644b0af36949")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Tap.pretty/Murata_RDE_108156_Horizontal_P5mm.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/Murata_RDE_108156_Horizontal_P5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4945,7 +4945,7 @@
 			(uuid "2e67aba0-7fd1-4788-9665-643f398495c9")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/AE-MICRO-SD-DIP_with_headers.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/AE-MICRO-SD-DIP_with_headers.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5307,7 +5307,7 @@
 			(uuid "3b5d7f9e-a4ab-41fd-b3d9-426059174789")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/3d-models/DMR-09SGG.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/DMR-09SGG.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5655,7 +5655,7 @@
 			(uuid "dd7f0290-8697-4927-b1a2-9aac9dd6e10e")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/Tap.pretty/GROVE_110990037_ENVELOPE.step"
+		(model "${KIPRJMOD}/3d-models/pcb-rule/GROVE_110990037_ENVELOPE.step"
 			(offset
 				(xyz 0 0 0)
 			)

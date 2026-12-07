@@ -2,7 +2,7 @@
 (generator "eeschema")
 (uuid 088ba358-7171-5300-a7ac-72a35856fc12)
 (paper "A3")
-(title_block (title "Power Supply, Bias and Comparator Thresholds") (date "2026-11-30") (rev "1") (comment 1 "Designed by FA Labo"))
+(title_block (title "RS-232C Tap Logger | Power Supply, Bias and Thresholds") (date "2026-11-30") (rev "1") (comment 1 "Designed by FA Labo") (comment 2 "100 x 100 mm carrier / 8-channel RS-232C logging"))
 (lib_symbols
 		(symbol "power:GND"
 		(power global)
@@ -517,7 +517,7 @@
     (pin "1" (uuid "f89c3ebf-93ce-47a7-b3da-98a819aa37e6"))
     (instances (project "RS232C-Tap-Logger" (path "/6f77576b-23fc-5cd9-a64e-f3385d45aafe/068c70e1-62bf-5dbc-aa0d-1997a83ae8c5" (reference "#PWR105") (unit 1)))))
 (global_label "5V_A" (shape passive) (at 259.0800 66.0400 180) (effects (font (size 1.0 1.0)) (justify left)) (uuid 1101d050-6c71-48f4-99c6-024076b9cf31))
-(text "Power Supply, Bias and Comparator Thresholds" (at 16.5100 13.9700 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid f8fe94a5-87c9-4853-afe0-eb9c7385c080))
+(text "RS-232C Tap Logger | Power Supply, Bias and Thresholds" (at 16.5100 13.9700 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid f8fe94a5-87c9-4853-afe0-eb9c7385c080))
 (text "Use a regulated 12 V center-positive adapter. Adapter return, USB ground and DE-9 signal ground share circuit ground." (at 16.5100 21.5900 0) (effects (font (size 1.25 1.25)) (justify left top)) (uuid 93492a82-47a1-4d9f-9ffe-ce5025773427))
 (text "Power path  |  DC jack > reverse protection > 5 V module (BP5293-50) > Q3 > 5V_A (WeAct H1.2)" (at 16.5100 31.7500 0) (effects (font (size 1.75 1.75) (bold yes)) (justify left top)) (uuid 182e73d7-14bb-49a2-a781-6b6aaab68ca9))
 (text "D2 blocks reverse polarity. Drop about 0.4 V;\nPS1 needs 7 V minimum." (at 26 86.36 0) (effects (font (size 1.25 1.25)) (justify left top)) (uuid 7611e9c1-484b-45ac-a771-0b66a736cc6c))

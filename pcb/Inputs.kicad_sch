@@ -2,7 +2,7 @@
 (generator "eeschema")
 (uuid 81cb04cd-c039-5bdb-b521-f4a991a3e3cf)
 (paper "A3")
-(title_block (title "RS-232C Input Comparators | Eight Channels") (date "2026-11-30") (rev "1") (comment 1 "Designed by FA Labo"))
+(title_block (title "RS-232C Tap Logger | Input Comparators") (date "2026-11-30") (rev "1") (comment 1 "Designed by FA Labo") (comment 2 "100 x 100 mm carrier / 8-channel RS-232C logging"))
 (lib_symbols
 		(symbol "power:GND"
 		(power global)
@@ -134,7 +134,7 @@
 (symbol "Tap:Resistor" (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (in_bom yes) (on_board yes) (property "Reference" "R" (at 0.0000 6.3500 0) (effects (font (size 1.15 1.15)) )) (property "Value" "Resistor" (at 0.0000 3.8100 0) (effects (font (size 1.15 1.15)) )) (symbol "Resistor_0_1" (rectangle (start -2.5400 0.9525) (end 2.5400 -0.9525) (stroke (width 0.25) (type default)) (fill (type background)))) (symbol "Resistor_1_1" (pin passive line (at -5.0800 0.0000 0) (length 2.5400) (name "1" (effects (font (size 0.95 0.95)) )) (number "1" (effects (font (size 0.95 0.95)) )))
 (pin passive line (at 5.0800 0.0000 180) (length 2.5400) (name "2" (effects (font (size 0.95 0.95)) )) (number "2" (effects (font (size 0.95 0.95)) )))
 )))
-(text "RS-232C Input Comparators | Eight Channels" (at 16.5100 13.9700 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid 2bc7d2df-8f94-450d-93b0-a28c40698037))
+(text "RS-232C Tap Logger | Input Comparators" (at 16.5100 13.9700 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left top)) (uuid 2bc7d2df-8f94-450d-93b0-a28c40698037))
 (text "Each line feeds the LM393 through two 100k resistors. POS is high above VHI. NEG is high below VLO. Both are low inside the window." (at 16.5100 21.5900 0) (effects (font (size 1.25 1.25)) (justify left top)) (uuid 4c81576b-9392-44e0-9d30-a938372c8c2b))
 (text "TXD | GP1 / GP2" (at 16.5100 31.7500 0) (effects (font (size 1.75 1.75) (bold yes)) (justify left top)) (uuid afce2717-ef66-4dd5-b2cf-42c0f7c0cfa5))
 (symbol (lib_id "Tap:Resistor") (at 34.2900 53.3400 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid fdfd40d6-a205-5cbf-b35c-91d415230c12) (property "Reference" "R1" (at 34.2900 46.9900 0) (effects (font (size 1.15 1.15)) )) (property "Value" "100k" (at 34.2900 49.5300 0) (effects (font (size 1.05 1.05)) )) (property "Footprint" "Tap:R_0603_1608Metric_DFM" (at 34.2900 53.3400 0) (effects (font (size 1.15 1.15)) (hide yes))) (property "Supplier" "LCSC" (at 34.2900 53.3400 0) (effects (font (size 1.15 1.15)) (hide yes))) (property "Assembly" "JLCPCB PCBA" (at 34.2900 53.3400 0) (effects (font (size 1.15 1.15)) (hide yes))) (property "LCSC" "C25803" (at 34.2900 53.3400 0) (effects (font (size 1.15 1.15)) (hide yes))) (property "MPN" "0603WAF1003T5E" (at 34.2900 53.3400 0) (effects (font (size 1.15 1.15)) (hide yes))) (instances (project "RS232C-Tap-Logger" (path "/6f77576b-23fc-5cd9-a64e-f3385d45aafe/0e507077-16d2-553d-949c-dc865e77c6d7" (reference "R1") (unit 1)))))

@@ -4,7 +4,7 @@
 
 ![基板を組み込んだケース。上面にLCDとつまみ、前面に電源や信号の端子がある](Case_Print_Rev1_Exterior.png)
 
-[ブラウザーでケースを回転して見る](../3d-models/Case_Browser.stl)・[トレーと上ぶたを開いた図](Case_Print_Rev1.png)・[基板を含む組立STEP](../3d-models/Case_Print_Rev1_Assembly.step)
+[トレーと上ぶたを開いた図](Case_Print_Rev1.png)・[基板を含む組立STEP](../3d-models/RS232C-Tap-Logger-Case-Assembly.step)
 
 ## 印刷と組み立て
 
@@ -62,4 +62,4 @@
 
 ## 編集用ファイル
 
-[SolidCraftモデル](../3d-models/Case_Print_Rev1.sc)・[ケース単体STEP](../3d-models/Case_Print_Rev1.step)・[実装済み基板とケースの組立STEP](../3d-models/Case_Print_Rev1_Assembly.step)
+[SolidCraftモデル](../3d-models/Case_Print_Rev1.sc)・[ケース単体STEP](../3d-models/Case_Print_Rev1.step)・[実装済み基板とケースの組立STEP](../3d-models/RS232C-Tap-Logger-Case-Assembly.step)

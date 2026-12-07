@@ -52,11 +52,11 @@ Rev.1の基板と製造用データを作成済みです。ERC・DRC・未配線
 
 ## 3Dプリント用ケース
 
-[![RS-232C Tap Logger Rev.1のケース外観](enclosure/drawings/Case_Exterior.png)](enclosure/drawings/Case_Exterior.png)
+[![RS-232C Tap Logger Rev.1のケース外観](enclosure/drawings/Case_Print_Rev1_Exterior.png)](enclosure/drawings/Case_Print_Rev1_Exterior.png)
 
 ふたはM3の熱圧入インサートとM3×6 mmねじ各4個で固定します。組立手順で、液晶の支持部品、左右のDE-9の取り付け、前面端子の差し込み寸法を確認できます。
 
-[ケース3D（GitHubブラウザー表示）](enclosure/3d-models/Case_Browser.stl)・[3Dビューア（ダウンロードしてブラウザーで開く）](enclosure/viewer/index.html)・[ケースSTEP](enclosure/3d-models/Case_Print_Rev1.step)・[編集用SolidCraftモデル](enclosure/3d-models/Case_Print_Rev1.sc)・[底STL](enclosure/print/Case_Print_Rev1_Tray.stl)・[ふたSTL](enclosure/print/Case_Print_Rev1_Lid.stl)・[組立手順](enclosure/drawings/Case_Print_Rev1.md)・[基板を含む組立STEP](enclosure/3d-models/Case_Print_Rev1_Assembly.step)
+[ケースSTEP](enclosure/3d-models/Case_Print_Rev1.step)・[編集用SolidCraftモデル](enclosure/3d-models/Case_Print_Rev1.sc)・[底STL](enclosure/print/Case_Print_Rev1_Tray.stl)・[ふたSTL](enclosure/print/Case_Print_Rev1_Lid.stl)・[組立手順](enclosure/drawings/Case_Print_Rev1.md)・[基板を含む組立STEP](enclosure/3d-models/RS232C-Tap-Logger-Case-Assembly.step)
 
 ## ライセンス
 

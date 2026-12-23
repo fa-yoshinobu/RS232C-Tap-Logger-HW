@@ -16,7 +16,7 @@ REV = "1"
 DATE = "2026-11-30"
 STEM = f"{BOARD.stem}-Rev{REV}"
 BOM = ROOT / "manufacturing" / f"Rev{REV}" / f"{STEM}-Hand-BOM.csv"
-OUTPUT = ROOT / "enclosure" / "drawings" / f"{STEM}-Hand-Solder-Assembly.pdf"
+OUTPUT = ROOT / "case" / "drawings" / f"{STEM}-Hand-Solder-Assembly.pdf"
 BOM_COLUMNS = ("基板上の位置", "型番・品名", "数量/枚", "条件・取付")
 PRECISION_RESISTORS = RESISTORS_10K = ()
 INSERTED = "J1 J2 J3 J4 J6 J7 J8 A1 PS1 C22 C27 Y1".split()

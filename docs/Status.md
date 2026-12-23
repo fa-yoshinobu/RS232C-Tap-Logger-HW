@@ -1,10 +1,10 @@
 # RS-232C Tap Logger 作業状況
 
-[README](../README.md) ／ [設計資料](Design.md) ／ [製造・部品手配](Manufacturing.md) ／ [Rev1の発注記録とレビュー](Review.md)
+[README](../README.md) ／ [設計資料](Design.md) ／ [製造・部品手配](Manufacturing.md) ／ [Rev1の発注記録とレビュー](verification/Review.md)
 
 | 版 | 状態 | データ |
 |---|---|---|
-| Rev1 | 2026-11-30に試作発注済み。実物は未組み立て（2026-12-23時点）。[組み立てで問題になる箇所](Assembly-Notes.md) | [manufacturing/Rev1/](../manufacturing/Rev1/)、タグ `rev1-order-20261130` |
+| Rev1 | 2026-11-30に試作発注済み。実物は未組み立て（2026-12-23時点）。[組み立てで問題になる箇所](Assembly.md) | [manufacturing/Rev1/](../manufacturing/Rev1/)、タグ `rev1-order-20261130` |
 | Rev2 | 作業中・未発注。製造データは未出力 | [pcb/](../pcb/)、[回路図PDF](design/RS232C-Tap-Logger-Rev2-Schematic.pdf) |
 
 ## Rev2の変更点（2026-12-23）
@@ -49,5 +49,5 @@ Rev1の下記の項目は、Rev2でも直していない。
 
 次の資料はRev1のもので、3Dモデルの更新を反映していない。
 
-- [手はんだ実装図](../enclosure/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)、[基板STEP](../enclosure/3d-models/RS232C-Tap-Logger-Rev1-PCBA.step)、ケース組立STEP 2点、[ブラウザー用3Dビューア](../enclosure/viewer/index.html)
+- [手はんだ実装図](../case/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)、[基板STEP](../case/3d-models/RS232C-Tap-Logger-Rev1-PCBA.step)、ケース組立STEP 2点、[ブラウザー用3Dビューア](../case/viewer/index.html)
 - [干渉検査の記録](verification/Rev1/case/Case_Clearance_2026-11-30.json)

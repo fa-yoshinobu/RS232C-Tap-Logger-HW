@@ -1,8 +1,8 @@
-"""Rebuild the browser viewer models (enclosure/viewer/models/*.js) from this repo's 3D data.
+"""Rebuild the browser viewer models (case/viewer/models/*.js) from this repo's 3D data.
 
 usage: python scripts/build_viewer_models.py
 needs: cadquery-ocp (pip install cadquery-ocp) for STEP sources; KiCad 10 kicad-cli for PCB sources.
-Each model is a GLB, gzip-compressed and base64-encoded into a script, so enclosure/viewer/index.html
+Each model is a GLB, gzip-compressed and base64-encoded into a script, so case/viewer/index.html
 works when opened straight from disk."""
 import base64
 import gzip
@@ -12,10 +12,10 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "enclosure/viewer/models"
+OUT = ROOT / "case/viewer/models"
 # name: (kind, source, option) - kind "step" (option: top-level component to leave out), "pcb" or "glb".
 SOURCES = {
-    "rs232c": ("step", "enclosure/3d-models/Case_Print_Rev1_Assembly.step", None),
+    "rs232c": ("step", "case/3d-models/Case_Print_Rev1_Assembly.step", None),
 }
 
 

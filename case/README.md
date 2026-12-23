@@ -2,11 +2,11 @@
 
 100 × 100 mmのRev.1基板を収めるトレーと着脱式の上ぶた。左右にDE-9、前面にUSB-C、Grove 2口、microSD、DCジャックを配置した。上面からLCD、つまみ、モジュールの押しボタン、WeActの操作部を使える。
 
-![基板を組み込んだケース。上面にLCDとつまみ、前面に電源や信号の端子がある](Case_Print_Rev1_Exterior.png)
+![基板を組み込んだケース。上面にLCDとつまみ、前面に電源や信号の端子がある](drawings/Case_Print_Rev1_Exterior.png)
 
-[トレーと上ぶたを開いた図](Case_Print_Rev1.png)・[基板を含む組立STEP](../3d-models/RS232C-Tap-Logger-Case-Assembly.step)
+[トレーと上ぶたを開いた図](drawings/Case_Print_Rev1.png)・[基板を含む組立STEP](3d-models/RS232C-Tap-Logger-Case-Assembly.step)
 
-**印刷する前に、購入した液晶モジュールのつまみの位置を測る。** 見直した3Dモデルでは、つまみが上ぶたのφ18 mm開口の縁に当たる。[寸法と根拠](../../docs/Status.md#rev2で未対応の項目)
+**印刷する前に、購入した液晶モジュールのつまみの位置を測る。** 見直した3Dモデルでは、つまみが上ぶたのφ18 mm開口の縁に当たる。[寸法と根拠](../docs/Status.md#rev2で未対応の項目)
 
 ## 印刷と組み立て
 
@@ -14,11 +14,11 @@
 
 | 必要なもの | 数 | 仕様 |
 |---|---:|---|
-| 印刷部品 | 各1 | [トレーSTL](../print/Case_Print_Rev1_Tray.stl)・[上ぶたSTL](../print/Case_Print_Rev1_Lid.stl) |
+| 印刷部品 | 各1 | [トレーSTL](print/Case_Print_Rev1_Tray.stl)・[上ぶたSTL](print/Case_Print_Rev1_Lid.stl) |
 | ふた用インサート | 4 | M3×0.5、外径4.5 mm、長さ4.0 mm。寸法適合例は東海物産 WB-304540。[メーカー寸法表・熱圧入条件](https://www.tokai-mmc.co.jp/insert/seihin_wb.html) |
 | ふた用ねじ | 4 | M3×6 mmのなべ小ねじ。頭径はφ6.4 mmの座ぐりに収まるもの |
 | 基板用ねじ | 4 | M3×6 mmの樹脂用タッピングねじ。頭径φ6.0 mm、高さ2.4 mmの想定 |
-| 液晶支持部品 | 1組 | 液晶の四隅に樹脂スペーサーを取り付ける。[液晶スペーサーの組立図](RTC_Assembly.md) |
+| 液晶支持部品 | 1組 | 液晶の四隅に樹脂スペーサーを取り付ける。[液晶スペーサーの組立図](RTC-Assembly.md) |
 
 1. トレーに基板を入れる前に、外周のボス4本にインサートを熱圧入する。インサート上端をボスの座面と面一にする。
 2. 左右のDE-9を基板に密着させてはんだ付けする。WeAct裏面のVBUS–5Vジャンパは開放にする。液晶を組み、実装済みの基板をトレーへ真上から下ろす。
@@ -56,13 +56,13 @@
 
 ## 検証
 
-- 2026年11月30日に現行の `RS232C-Tap-Logger-Rev1-PCBA.step` から組立STEPを再生成した。入力STEPに含まれる未実装のR66モデルを組立から除き、表面12点・裏面106点・基板本体の119項目をトレー・上ぶたと照合した。ケース同士を含む239組で体積干渉0件。C32とケースの公称最小すきまは4.32 mm、D3は3.70 mm。組立STEPを読み戻し、形状が有効でケースを含む121項目があることを確認した。検査範囲は部品とケースの公称寸法。[検証記録](../../docs/verification/Rev1/case/Case_Clearance_2026-11-30.json)・[再生成スクリプト](../../scripts/build_case_assembly.py)
+- 2026年11月30日に現行の `RS232C-Tap-Logger-Rev1-PCBA.step` から組立STEPを再生成した。入力STEPに含まれる未実装のR66モデルを組立から除き、表面12点・裏面106点・基板本体の119項目をトレー・上ぶたと照合した。ケース同士を含む239組で体積干渉0件。C32とケースの公称最小すきまは4.32 mm、D3は3.70 mm。組立STEPを読み戻し、形状が有効でケースを含む121項目があることを確認した。検査範囲は部品とケースの公称寸法。[検証記録](../docs/verification/Rev1/case/Case_Clearance_2026-11-30.json)・[再生成スクリプト](../scripts/build_case_assembly.py)
 - 2026年12月23日に、更新後のJ4とC27のモデルだけをケースと照合した。C27は干渉0件（最小すきま5.22 mm）。J4はトレーと干渉せず、上ぶたのつまみ用開口の縁と0.26 mm³重なる。ほかの部品と組立STEPは更新していない。
 - 単体STEPと組立STEPのケースはどちらも閉じた2ソリッドで、編集モデルの体積と一致する。4本のボス・座面の周囲は5°刻みで肉厚と穴深さを確認した。
-- 印刷用STLは各1個の閉じたメッシュ。Bambu Studio 2.7.1.62のX1 Carbon、Generic ABS、0.4 mmノズル、積層0.20 mm、サポートなしでG-codeを生成した。トレー150層、上ぶた110層。[前面・上ぶたの刻印と押出経路](ABS-Port-Markings.png)
+- 印刷用STLは各1個の閉じたメッシュ。Bambu Studio 2.7.1.62のX1 Carbon、Generic ABS、0.4 mmノズル、積層0.20 mm、サポートなしでG-codeを生成した。トレー150層、上ぶた110層。[前面・上ぶたの刻印と押出経路](drawings/ABS-Port-Markings.png)
 
 試作ではインサートの圧入・引抜強度、ねじの締まり、はんだ付け後のDE-9とふたの嵌合を確かめる。USB-CとGroveを同時に挿した状態でmicroSDを抜き差しできること、DCプラグの差し込み、表示窓・LEDの見え方も実物で確認する。ケースを閉じ、LCDと記録を継続したときの温度上昇は未測定。
 
 ## 編集用ファイル
 
-[SolidCraftモデル](../3d-models/Case_Print_Rev1.sc)・[ケース単体STEP](../3d-models/Case_Print_Rev1.step)・[実装済み基板とケースの組立STEP](../3d-models/RS232C-Tap-Logger-Case-Assembly.step)
+[SolidCraftモデル](3d-models/Case_Print_Rev1.sc)・[ケース単体STEP](3d-models/Case_Print_Rev1.step)・[実装済み基板とケースの組立STEP](3d-models/RS232C-Tap-Logger-Case-Assembly.step)

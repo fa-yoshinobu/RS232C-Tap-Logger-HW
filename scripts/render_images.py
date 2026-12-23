@@ -14,8 +14,8 @@ IMAGES = (
     ("docs/design/PCB_Routing_Front.png", 2000, 2000, "F.Cu,F.Silkscreen,Edge.Cuts"),
     ("docs/design/PCB_Routing_Back.png", 2000, 2000, "B.Cu,B.Silkscreen,Edge.Cuts", "--mirror"),
     ("docs/design/PCB_Routing_Both.png", 2000, 2000, "F.Cu,B.Cu,B.Silkscreen,F.Silkscreen,Edge.Cuts"),
-    ("enclosure/drawings/PCBA_Front.png", 1768, 1768, "top"),
-    ("enclosure/drawings/PCBA_Back.png", 1768, 1768, "bottom"),
+    ("case/drawings/PCBA_Front.png", 1768, 1768, "top"),
+    ("case/drawings/PCBA_Back.png", 1768, 1768, "bottom"),
 )
 
 

@@ -19,7 +19,7 @@ RS-232C機器2台の間にDE-9オス・メスで挿入し、送受信データ�
 
 電源はDC出力が接地されていない安定化12 V・1 AのACアダプター（外径5.5 mm、内径2.1 mm、センタープラス）を使用します。ログは測定後にmicroSDを取り出して読み込みます。[対応アダプターの例](https://akizukidenshi.com/catalog/g/g117429/)
 
-[RS-232Cの接続例](docs/Wiring-RS232C.md)に、DE-9オス・メスの挿入位置、送受信を観測する配線、本体電源のつなぎ方を示します。
+[RS-232Cの接続例](docs/wiring/Wiring-RS232C.md)に、DE-9オス・メスの挿入位置、送受信を観測する配線、本体電源のつなぎ方を示します。
 
 ## 主な仕様
 
@@ -45,8 +45,8 @@ RS-232C機器2台の間にDE-9オス・メスで挿入し、送受信データ�
 | 状況と残件 | [作業状況](docs/Status.md) |
 | 設計 | [設計資料](docs/Design.md)・[回路図PDF（Rev2）](docs/design/RS232C-Tap-Logger-Rev2-Schematic.pdf)・[KiCadデータ](pcb/)・[ピン照合表](docs/design/Pin_Mapping.csv) |
 | 製造・部品手配（Rev1） | [入稿ファイルと発注条件](docs/Manufacturing.md)・[JLCPCB実装部品表](manufacturing/Rev1/RS232C-Tap-Logger-Rev1-PCBA-BOM.csv)・[手はんだ部品表](manufacturing/Rev1/RS232C-Tap-Logger-Rev1-Hand-BOM.csv) |
-| 組立 | **[組み立てで問題になる箇所（先に読む）](docs/Assembly-Notes.md)**・[手はんだ実装図（Rev1）](enclosure/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[RTCと液晶下の寸法](enclosure/drawings/RTC_Assembly.md)・[ケースの印刷と組立](enclosure/drawings/Case_Print_Rev1.md) |
-| 検証 | [Rev1の発注記録とレビュー](docs/Review.md)・[検査記録](docs/verification/) |
+| 組立 | **[組み立てで問題になる箇所（先に読む）](docs/Assembly.md)**・[手はんだ実装図（Rev1）](case/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[RTCと液晶下の寸法](case/RTC-Assembly.md)・[ケースの印刷と組立](case/README.md) |
+| 検証 | [Rev1の発注記録とレビュー](docs/verification/Review.md)・[検査記録](docs/verification/) |
 
 ## 基板の外観（Rev2）
 
@@ -54,7 +54,7 @@ RS-232C機器2台の間にDE-9オス・メスで挿入し、送受信データ�
 
 | 表面（操作側）の実装3D図 | 裏面（工場実装側）の実装3D図 |
 | --- | --- |
-| [![RS-232C Tap Loggerの表面3D図](enclosure/drawings/PCBA_Front.png)](enclosure/drawings/PCBA_Front.png) | [![RS-232C Tap Loggerの裏面3D図](enclosure/drawings/PCBA_Back.png)](enclosure/drawings/PCBA_Back.png) |
+| [![RS-232C Tap Loggerの表面3D図](case/drawings/PCBA_Front.png)](case/drawings/PCBA_Front.png) | [![RS-232C Tap Loggerの裏面3D図](case/drawings/PCBA_Back.png)](case/drawings/PCBA_Back.png) |
 
 | 表面の配線（F.Cu） | 裏面の配線（B.Cu） |
 | --- | --- |
@@ -62,16 +62,16 @@ RS-232C機器2台の間にDE-9オス・メスで挿入し、送受信データ�
 
 ## 3Dプリント用ケース
 
-[![RS-232C Tap Loggerのケース外観](enclosure/drawings/Case_Print_Rev1_Exterior.png)](enclosure/drawings/Case_Print_Rev1_Exterior.png)
+[![RS-232C Tap Loggerのケース外観](case/drawings/Case_Print_Rev1_Exterior.png)](case/drawings/Case_Print_Rev1_Exterior.png)
 
 ふたはM3の熱圧入インサートとM3×6 mmねじ各4個で固定します。印刷する前に、[つまみ用開口の確認事項](docs/Status.md#rev2で未対応の項目)を読んでください。
 
-[組立手順](enclosure/drawings/Case_Print_Rev1.md)・[底STL](enclosure/print/Case_Print_Rev1_Tray.stl)・[ふたSTL](enclosure/print/Case_Print_Rev1_Lid.stl)・[ケースSTEP](enclosure/3d-models/Case_Print_Rev1.step)・[編集用SolidCraftモデル](enclosure/3d-models/Case_Print_Rev1.sc)・[Rev1基板を含む組立STEP](enclosure/3d-models/RS232C-Tap-Logger-Case-Assembly.step)
+[組立手順](case/README.md)・[底STL](case/print/Case_Print_Rev1_Tray.stl)・[ふたSTL](case/print/Case_Print_Rev1_Lid.stl)・[ケースSTEP](case/3d-models/Case_Print_Rev1.step)・[編集用SolidCraftモデル](case/3d-models/Case_Print_Rev1.sc)・[Rev1基板を含む組立STEP](case/3d-models/RS232C-Tap-Logger-Case-Assembly.step)
 
 ## ライセンス
 
 本プロジェクトのオリジナルのハードウェア設計を **CERN Open Hardware Licence Version 2 – Weakly Reciprocal（`CERN-OHL-W-2.0`）** で公開します。[ライセンス全文](LICENSE)
 
-対象は、KiCadの回路図・基板・プロジェクトとプロジェクト独自のライブラリ、編集用ケースモデル、独自の部品モデル、およびこれらに対応する製造・組立データのうち本プロジェクトが権利を持つ部分です。編集用ソースと製造・組立に必要な情報は、このリポジトリの [KiCadデータ](pcb/)・[ケースデータ](enclosure/)・[製造資料](docs/Manufacturing.md) にあります。[Source Location](https://github.com/fa-yoshinobu/RS232C-Tap-Logger-HW)
+対象は、KiCadの回路図・基板・プロジェクトとプロジェクト独自のライブラリ、編集用ケースモデル、独自の部品モデル、およびこれらに対応する製造・組立データのうち本プロジェクトが権利を持つ部分です。編集用ソースと製造・組立に必要な情報は、このリポジトリの [KiCadデータ](pcb/)・[ケースデータ](case/)・[製造資料](docs/Manufacturing.md) にあります。[Source Location](https://github.com/fa-yoshinobu/RS232C-Tap-Logger-HW)
 
 第三者のデータには各権利者の利用条件が適用されます。KiCad標準ライブラリにはKiCadのライセンスが適用されます。基板シルクのOpen Source Hardware歯車ロゴはMacklin Chaffeeのデザイン（CC-SA）です。[KiCadライブラリのライセンス](https://www.kicad.org/libraries/license/)・[OSHWAのロゴ使用条件](https://oshwa.org/resources/open-source-hardware-logo/)

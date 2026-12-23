@@ -38,4 +38,4 @@
 - 24 Vのアダプターを挿さない。D3が導通し、短絡状態で壊れることがある。
 - 初回はUSBをつながず、電流制限付きの12 Vで通電する。[測る場所と合格条件](Design.md#dcジャック給電)
 
-[現物で確認する項目](Status.md#現物で確認する項目)・[手はんだ実装図](../enclosure/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[RTCと液晶下の寸法](../enclosure/drawings/RTC_Assembly.md)・[ケースの印刷と組立](../enclosure/drawings/Case_Print_Rev1.md)
+[現物で確認する項目](Status.md#現物で確認する項目)・[手はんだ実装図](../case/drawings/RS232C-Tap-Logger-Rev1-Hand-Solder-Assembly.pdf)・[RTCと液晶下の寸法](../case/RTC-Assembly.md)・[ケースの印刷と組立](../case/README.md)

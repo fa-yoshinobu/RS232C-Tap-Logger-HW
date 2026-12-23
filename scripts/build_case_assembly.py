@@ -23,7 +23,7 @@ from OCP.XCAFDoc import XCAFDoc_DocumentTool, XCAFDoc_Editor
 from OCP.gp import gp_Trsf, gp_Vec
 
 ROOT = Path(__file__).resolve().parents[1]
-MODELS = ROOT / "enclosure" / "3d-models"
+MODELS = ROOT / "case" / "3d-models"
 PCBA = MODELS / "RS232C-Tap-Logger-Rev1-PCBA.step"
 CASE = MODELS / "Case_Print_Rev1.step"
 OUTPUT = MODELS / "Case_Print_Rev1_Assembly.step"

@@ -15,7 +15,7 @@ PRODUCT = "RS-232C Tap Logger"
 REV = "1"
 DATE = "2026-11-30"
 STEM = f"{BOARD.stem}-Rev{REV}"
-BOM = ROOT / "pcb" / "manufacturing" / f"{STEM}-Hand-BOM.csv"
+BOM = ROOT / "manufacturing" / f"Rev{REV}" / f"{STEM}-Hand-BOM.csv"
 OUTPUT = ROOT / "enclosure" / "drawings" / f"{STEM}-Hand-Solder-Assembly.pdf"
 BOM_COLUMNS = ("基板上の位置", "型番・品名", "数量/枚", "条件・取付")
 PRECISION_RESISTORS = RESISTORS_10K = ()

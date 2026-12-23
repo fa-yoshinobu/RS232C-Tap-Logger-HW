@@ -1254,7 +1254,7 @@
 		(uuid "4d70bdbb-16ed-488c-83ee-105f57ce2e72")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/WeAct_RP2350B_simplified.step"
+	(model "${KIPRJMOD}/3d-models/WeAct_RP2350B_Core.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

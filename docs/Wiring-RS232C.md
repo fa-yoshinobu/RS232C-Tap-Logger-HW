@@ -10,4 +10,4 @@ DE-9オスを持つPCまたはRS-232C変換器を例に、既存の通信回線�
 
 **送信試験**ではPC・変換器から電文を送り、相手機器からの応答と合わせてロガーで観測します。ロガー自身はRS-232Cの線を受動的に中継・記録するため、送信モードはありません。
 
-DE-9の5番（信号グラウンド、SG）、DC入力の負極、USBのGNDは基板内で共通です。測定中はロガーのUSBをPCから外した状態で使用します。[回路図PDF](RS232C-Tap-Logger-Rev1-Schematic.pdf)・[端子と信号の対応](Pin_Mapping.csv)
+DE-9の5番（信号グラウンド、SG）、DC入力の負極、USBのGNDは基板内で共通です。測定中はロガーのUSBをPCから外した状態で使用します。[回路図PDF](design/RS232C-Tap-Logger-Rev2-Schematic.pdf)・[端子と信号の対応](design/Pin_Mapping.csv)

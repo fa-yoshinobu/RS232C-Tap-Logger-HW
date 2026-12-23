@@ -1292,7 +1292,7 @@
 		(uuid "ef8d156e-9fc8-4311-8ed4-fcad4b956ff8")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/3d-models/WeAct_RP2350B_simplified.step"
+	(model "${KIPRJMOD}/3d-models/WeAct_RP2350B_Core.step"
 		(offset
 			(xyz 0 0 0)
 		)

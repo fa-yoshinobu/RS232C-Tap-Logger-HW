@@ -20,7 +20,7 @@
 (pad "" np_thru_hole circle (at -42.35 18.7) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask"))
 (pad "" np_thru_hole circle (at 42.35 -18.7) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask"))
 (pad "" np_thru_hole circle (at 42.35 18.7) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask"))
-	(model "${KIPRJMOD}/3d-models/TFT24_EC11_with_headers.step"
+	(model "${KIPRJMOD}/3d-models/TFT24_EC11_12P_90x43_Socket.step"
 		(offset (xyz 0 0 0))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 0))

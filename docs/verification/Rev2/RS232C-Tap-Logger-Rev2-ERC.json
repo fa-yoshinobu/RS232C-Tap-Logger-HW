@@ -1,0 +1,47 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T10:00:43",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/6f77576b-23fc-5cd9-a64e-f3385d45aafe",
+            "violations": []
+        },
+        {
+            "path": "/Input Comparators/",
+            "uuid_path": "/6f77576b-23fc-5cd9-a64e-f3385d45aafe/0e507077-16d2-553d-949c-dc865e77c6d7",
+            "violations": []
+        },
+        {
+            "path": "/Power and Bias/",
+            "uuid_path": "/6f77576b-23fc-5cd9-a64e-f3385d45aafe/068c70e1-62bf-5dbc-aa0d-1997a83ae8c5",
+            "violations": []
+        }
+    ],
+    "source": "RS232C-Tap-Logger.kicad_sch"
+}

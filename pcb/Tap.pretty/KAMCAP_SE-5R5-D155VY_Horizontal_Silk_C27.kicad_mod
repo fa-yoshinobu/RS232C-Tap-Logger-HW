@@ -206,7 +206,7 @@
 		(uuid "d6457ebc-e826-47cb-b16f-20e0c5e37d5f")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Tap.pretty/KAMCAP_104250.step"
+	(model "${KIPRJMOD}/3d-models/KAMCAP_SE-5R5-D155VY.step"
 		(offset
 			(xyz 0 0 0)
 		)

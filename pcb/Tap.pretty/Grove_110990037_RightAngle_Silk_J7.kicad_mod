@@ -337,7 +337,7 @@
 		(uuid "4cf4963d-a61d-4961-a7d8-6a806da2530e")
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/Tap.pretty/GROVE_110990037_ENVELOPE.step"
+	(model "${KIPRJMOD}/3d-models/Seeed_Grove_1125R.step"
 		(offset
 			(xyz 0 0 0)
 		)

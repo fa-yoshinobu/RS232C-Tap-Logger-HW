@@ -1,6 +1,9 @@
 # Keep text files LF on every OS (KiCad writes LF).
 * text=auto eol=lf
 
+# Ordered fabrication files: keep the bytes that match the recorded SHA-256.
+manufacturing/** -text
+
 # Binary files
 *.png  binary
 *.jpg  binary
